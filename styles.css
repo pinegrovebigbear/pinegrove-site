@@ -49,7 +49,7 @@ a { color: var(--terracotta-dark); text-decoration: none; }
 a:hover { text-decoration: underline; }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--terracotta-dark); outline-offset: 3px; }
 .section-dark a:focus-visible, footer a:focus-visible, .hero a:focus-visible { outline-color: var(--amber); }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 
 .skip-link {
   position: fixed; left: 16px; top: -60px; z-index: 100;
